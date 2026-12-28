@@ -1,0 +1,1 @@
+import{a as e,t}from"./react-DK-MTtD8.js";var n=e(t(),1),r=(0,n.createContext)(null);function i(){let e=(0,n.useContext)(r);if(!e)throw Error(`useLang, LanguageProvider içinde kullanılmalı`);return e}var a=`/ekran-konfiguratoru/`;function o(e){return a+String(e).replace(/^\/+/,``)}export{r as n,i as r,o as t};
